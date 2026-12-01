@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "3.1",
   "updated": "2026-11-06",
   "matPools": {
     "push": [
@@ -1824,39 +1824,39 @@
               "steps": [
                 {
                   "name": "Side-lying external rotation, 2-3 lb dumbbell",
-                  "dose": "3 x 12 · NEEDS DUMBBELL · TIP: elbow pinned to your side",
                   "baseDose": "3 x 12",
-                  "tip": "elbow pinned to your side"
+                  "tip": "elbow pinned to your side",
+                  "dose": "3 x 12 · NEEDS DUMBBELLS · TIP: elbow pinned to your side"
                 },
                 {
-                  "name": "Add: lying serratus punch (press up, reach the ceiling), 5-8 lb",
-                  "dose": "3 x 12 · NEEDS DUMBBELL · TIP: reach the ceiling, don't shrug",
-                  "baseDose": "3 x 12",
-                  "tip": "reach the ceiling, don't shrug"
+                  "name": "Side-lying external rotation + lying serratus punch",
+                  "baseDose": "rotation 2 x 12, punch 2 x 12 (5-8 lb)",
+                  "tip": "reach the ceiling, don't shrug",
+                  "dose": "rotation 2 x 12, punch 2 x 12 (5-8 lb) · NEEDS DUMBBELLS · TIP: reach the ceiling, don't shrug"
                 },
                 {
-                  "name": "Add: bottoms-up kettlebell hold, light, elbow bent 90°",
-                  "dose": "3 x 20s · NEEDS DUMBBELL + KETTLEBELL · TIP: bell upside down, wrist straight",
-                  "baseDose": "3 x 20s",
-                  "tip": "bell upside down, wrist straight"
+                  "name": "Serratus punch + bottoms-up kettlebell hold",
+                  "baseDose": "punch 2 x 12, bell hold 2 x 20s (light)",
+                  "tip": "bell upside down, wrist straight",
+                  "dose": "punch 2 x 12, bell hold 2 x 20s (light) · NEEDS DUMBBELLS + KETTLEBELL · TIP: bell upside down, wrist straight"
                 },
                 {
                   "name": "Bottoms-up kettlebell carry, light",
-                  "dose": "3 x 20 steps · NEEDS KETTLEBELL · TIP: walk slowly, keep the bell still",
                   "baseDose": "3 x 20 steps",
-                  "tip": "walk slowly, keep the bell still"
+                  "tip": "walk slowly, keep the bell still",
+                  "dose": "3 x 20 steps · NEEDS KETTLEBELL · TIP: walk slowly, keep the bell still"
                 },
                 {
                   "name": "Bottoms-up kettlebell press, half-kneeling, ribs down",
-                  "dose": "3 x 6 · NEEDS KETTLEBELL · TIP: press only as high as ribs stay down",
                   "baseDose": "3 x 6",
-                  "tip": "press only as high as ribs stay down"
+                  "tip": "press only as high as ribs stay down",
+                  "dose": "3 x 6 · NEEDS KETTLEBELL · TIP: press only as high as ribs stay down"
                 },
                 {
                   "name": "Bottoms-up kettlebell press, slightly heavier",
-                  "dose": "3 x 6 · NEEDS KETTLEBELL · TIP: small jump in weight",
                   "baseDose": "3 x 6",
-                  "tip": "small jump in weight"
+                  "tip": "graduation: small jump in weight",
+                  "dose": "3 x 6 · NEEDS KETTLEBELL · TIP: graduation: small jump in weight"
                 }
               ],
               "cueFull": "Left shoulder (past dislocations): strength, not stretch. Light weight, slow, perfect control. Avoid the arm out to the side and rotated back position, and never hang or stretch into end range on this side."
@@ -2111,46 +2111,46 @@
               "startStep": 0,
               "steps": [
                 {
-                  "name": "Foam roller upper-back extension + child's pose lat stretch",
-                  "dose": "2 x 8 / 2 x 30s · NEEDS FOAM ROLLER · TIP: roller under shoulder blades",
-                  "baseDose": "2 x 8 / 2 x 30s",
-                  "tip": "roller under shoulder blades"
+                  "name": "Foam roller + lat stretch",
+                  "baseDose": "roller 2 x 8, child's pose lat stretch 2 x 30s",
+                  "tip": "roller under shoulder blades",
+                  "dose": "roller 2 x 8, child's pose lat stretch 2 x 30s · NEEDS FOAM ROLLER · TIP: roller under shoulder blades"
                 },
                 {
-                  "name": "Add: lying dowel overhead reach, ribs down",
-                  "dose": "2 x 10 · NEEDS FOAM ROLLER + DOWEL · TIP: dowel up only as far as ribs stay down",
-                  "baseDose": "2 x 10",
-                  "tip": "dowel up only as far as ribs stay down"
+                  "name": "Foam roller + lat stretch + dowel reach",
+                  "baseDose": "roller 2 x 8, lat stretch 30s, dowel reach 2 x 10",
+                  "tip": "dowel up only as far as ribs stay down",
+                  "dose": "roller 2 x 8, lat stretch 30s, dowel reach 2 x 10 · NEEDS FOAM ROLLER + DOWEL · TIP: dowel up only as far as ribs stay down"
                 },
                 {
-                  "name": "Add: right cross-body stretch and sleeper stretch",
-                  "dose": "2 x 30s each · NEEDS FOAM ROLLER + DOWEL · TIP: right arm only, gentle",
-                  "baseDose": "2 x 30s each",
-                  "tip": "right arm only, gentle"
+                  "name": "Foam roller + dowel reach + cross-body & sleeper stretch",
+                  "baseDose": "roller 2 x 8, dowel 2 x 10, stretches 2 x 30s each (right)",
+                  "tip": "right arm only, gentle",
+                  "dose": "roller 2 x 8, dowel 2 x 10, stretches 2 x 30s each (right) · NEEDS FOAM ROLLER + DOWEL · TIP: right arm only, gentle"
                 },
                 {
-                  "name": "Add: kneeling bench prayer stretch (elbows on bench, sit back)",
-                  "dose": "2 x 30s · NEEDS FOAM ROLLER + DOWEL + BENCH · TIP: sit back slowly, hold",
-                  "baseDose": "2 x 30s",
-                  "tip": "sit back slowly, hold"
+                  "name": "Dowel reach + sleeper stretch + bench prayer stretch",
+                  "baseDose": "dowel 2 x 10, sleeper 30s, prayer stretch 2 x 30s",
+                  "tip": "sit back slowly, hold",
+                  "dose": "dowel 2 x 10, sleeper 30s, prayer stretch 2 x 30s · NEEDS DOWEL + BENCH · TIP: sit back slowly, hold"
                 },
                 {
-                  "name": "Full routine, then wall slides ribs down, right arm a little higher each week",
-                  "dose": "2 x 10 · NEEDS FOAM ROLLER + DOWEL + BENCH + WALL · TIP: a little higher each week",
-                  "baseDose": "2 x 10",
-                  "tip": "a little higher each week"
+                  "name": "Bench prayer stretch + wall slides",
+                  "baseDose": "prayer stretch 2 x 30s, wall slides 2 x 10",
+                  "tip": "a little higher each week",
+                  "dose": "prayer stretch 2 x 30s, wall slides 2 x 10 · NEEDS BENCH + WALL · TIP: a little higher each week"
                 },
                 {
-                  "name": "Add: dowel overhead reach standing at the wall, back flat",
-                  "dose": "2 x 10 · NEEDS FOAM ROLLER + DOWEL + BENCH + WALL · TIP: back flat against the wall",
-                  "baseDose": "2 x 10",
-                  "tip": "back flat against the wall"
+                  "name": "Bench prayer stretch + standing dowel reach at the wall",
+                  "baseDose": "prayer stretch 30s, dowel at wall 2 x 10, back flat",
+                  "tip": "back and ribs stay on the wall",
+                  "dose": "prayer stretch 30s, dowel at wall 2 x 10, back flat · NEEDS BENCH + DOWEL + WALL · TIP: back and ribs stay on the wall"
                 },
                 {
-                  "name": "Add: active overhead holds, right arm, back against wall, ribs down",
-                  "dose": "3 x 15s · NEEDS FOAM ROLLER + DOWEL + BENCH + WALL · TIP: arm hovers off the wall, ribs down",
-                  "baseDose": "3 x 15s",
-                  "tip": "arm hovers off the wall, ribs down"
+                  "name": "Wall slides + active overhead holds (right arm)",
+                  "baseDose": "wall slides 2 x 10, holds 3 x 15s",
+                  "tip": "graduation: arm hovers, back flat",
+                  "dose": "wall slides 2 x 10, holds 3 x 15s · NEEDS WALL · TIP: graduation: arm hovers, back flat"
                 }
               ],
               "cueFull": "Right (repaired) shoulder. Slow, gentle, never force or bounce. Ribs down and lower back flat: the moment your back arches, you've reached your real range. Left shoulder: do the upper-back and lat parts, but skip the end-range shoulder stretches on that side."
