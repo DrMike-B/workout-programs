@@ -1096,7 +1096,7 @@
                   "ladders": [
                     "lStab",
                     "sidePlank",
-                    "farmer"
+                    "superman"
                   ]
                 },
                 {
@@ -1110,7 +1110,7 @@
               "ladders": [
                 "lStab",
                 "sidePlank",
-                "farmer",
+                "superman",
                 "row",
                 "vpull"
               ],
@@ -2905,39 +2905,6 @@
               ]
             },
             {
-              "id": "farmer",
-              "baseName": "Optional: Farmer's carry",
-              "name": "Mat · Optional: Farmer's carry",
-              "cue": "Stand tall, shoulders back and down, slow steps. Stop if the left shoulder feels pulled loose.",
-              "startStep": 0,
-              "steps": [
-                {
-                  "name": "Farmer's carry, 25 lb each hand",
-                  "baseDose": "3 x 30 steps",
-                  "tip": "no leaning, grip hard",
-                  "dose": "3 x 30 steps · NEEDS DUMBBELLS · TIP: no leaning, grip hard"
-                },
-                {
-                  "name": "Farmer's carry, 35 lb each hand",
-                  "baseDose": "3 x 30 steps",
-                  "tip": "shoulders stay level",
-                  "dose": "3 x 30 steps · NEEDS DUMBBELLS · TIP: shoulders stay level"
-                },
-                {
-                  "name": "Suitcase carry, 25 lb one side",
-                  "baseDose": "3 x 30 steps each side",
-                  "tip": "don't lean toward the weight",
-                  "dose": "3 x 30 steps each side · NEEDS DUMBBELLS · TIP: don't lean toward the weight"
-                },
-                {
-                  "name": "Suitcase carry, 35 lb one side",
-                  "baseDose": "3 x 30 steps each side",
-                  "tip": "graduation: tall and level",
-                  "dose": "3 x 30 steps each side · NEEDS DUMBBELLS · TIP: graduation: tall and level"
-                }
-              ]
-            },
-            {
               "id": "ballCurl",
               "baseName": "Optional: Ball hamstring curl",
               "name": "Mat · Optional: Ball hamstring curl",
@@ -3027,6 +2994,39 @@
                   "baseDose": "2 x 10 each",
                   "tip": "graduation: smooth both sides",
                   "dose": "2 x 10 each · NEEDS LEG PRESS · TIP: graduation: smooth both sides"
+                }
+              ]
+            },
+            {
+              "id": "superman",
+              "baseName": "Optional: Superman hold",
+              "name": "Mat · Optional: Superman hold",
+              "cue": "Lift low, not high. Glutes squeezed, eyes on the floor. Stop if your lower back pinches.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Superman hold, arms by your sides",
+                  "baseDose": "3 x 20s",
+                  "tip": "lift chest and legs an inch or two",
+                  "dose": "3 x 20s · TIP: lift chest and legs an inch or two"
+                },
+                {
+                  "name": "Superman hold, arms in a W (elbows bent)",
+                  "baseDose": "3 x 20s",
+                  "tip": "squeeze shoulder blades together",
+                  "dose": "3 x 20s · TIP: squeeze shoulder blades together"
+                },
+                {
+                  "name": "Superman hold, arms in a Y, only as high as comfortable",
+                  "baseDose": "3 x 20s",
+                  "tip": "right arm may sit lower, that's fine",
+                  "dose": "3 x 20s · TIP: right arm may sit lower, that's fine"
+                },
+                {
+                  "name": "Superman hold, arms in a Y",
+                  "baseDose": "3 x 30s",
+                  "tip": "graduation: steady breathing, no pinch",
+                  "dose": "3 x 30s · TIP: graduation: steady breathing, no pinch"
                 }
               ]
             }
