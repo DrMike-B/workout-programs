@@ -1041,7 +1041,6 @@
             "Band pull-aparts: 2 x 15",
             "Band external rotations, light band: 2 x 15 each arm",
             "Scapular push-ups: 2 x 10",
-            "Wrist push-ups (rock up onto fingers): 2 x 10",
             "Wall lat stretch: 2 x 30s",
             "Right shoulder: lying dowel overhead reach, ribs down: 10",
             "90/90 hip switches: 8"
@@ -2872,12 +2871,6 @@
               "startStep": 0,
               "steps": [
                 {
-                  "name": "Wrist rocks on all fours, fingers forward and back",
-                  "baseDose": "2 x 15 each",
-                  "tip": "shift your weight over your hands",
-                  "dose": "2 x 15 each · TIP: shift your weight over your hands"
-                },
-                {
                   "name": "Palm lift-offs: fingers stay down, palms lift",
                   "baseDose": "2 x 10",
                   "tip": "on all fours, slow up and down",
@@ -2890,10 +2883,16 @@
                   "dose": "2 x 15 · TIP: like a handstand balance correction"
                 },
                 {
-                  "name": "Wrist push-ups: rock up onto fingers from the floor",
+                  "name": "Wrist push-ups on all fours: rock up onto fingers",
                   "baseDose": "2 x 10",
-                  "tip": "graduation: smooth, pain-free next day",
-                  "dose": "2 x 10 · TIP: graduation: smooth, pain-free next day"
+                  "tip": "smooth, no bouncing",
+                  "dose": "2 x 10 · TIP: smooth, no bouncing"
+                },
+                {
+                  "name": "Wrist push-ups in bear position, knees lifted",
+                  "baseDose": "2 x 10",
+                  "tip": "graduation: pain-free the next day",
+                  "dose": "2 x 10 · TIP: graduation: pain-free the next day"
                 }
               ]
             }
