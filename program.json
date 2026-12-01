@@ -1059,6 +1059,7 @@
                 {
                   "name": "Mat",
                   "ladders": [
+                    "pikeCombo",
                     "pikePushup",
                     "legLowers"
                   ]
@@ -1072,6 +1073,7 @@
                 }
               ],
               "ladders": [
+                "pikeCombo",
                 "pikePushup",
                 "legLowers",
                 "dipSupport",
@@ -1128,16 +1130,16 @@
                   "name": "Mat",
                   "ladders": [
                     "rMob",
+                    "wrist",
                     "plankCombo",
-                    "pikeCombo",
                     "hollow"
                   ]
                 }
               ],
               "ladders": [
                 "rMob",
+                "wrist",
                 "plankCombo",
-                "pikeCombo",
                 "hollow"
               ],
               "after": ""
@@ -2859,6 +2861,39 @@
                   "baseDose": "3 x 15s",
                   "tip": "graduation: back flat the whole time",
                   "dose": "3 x 15s · NEEDS WALL · TIP: graduation: back flat the whole time"
+                }
+              ]
+            },
+            {
+              "id": "wrist",
+              "baseName": "Wrist conditioning",
+              "name": "Mat · Wrist conditioning",
+              "cue": "Hands flat, fingers spread. Slow and pain-free; your wrists carry more as the wall work grows.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Wrist rocks on all fours, fingers forward and back",
+                  "baseDose": "2 x 15 each",
+                  "tip": "shift your weight over your hands",
+                  "dose": "2 x 15 each · TIP: shift your weight over your hands"
+                },
+                {
+                  "name": "Palm lift-offs: fingers stay down, palms lift",
+                  "baseDose": "2 x 10",
+                  "tip": "on all fours, slow up and down",
+                  "dose": "2 x 10 · TIP: on all fours, slow up and down"
+                },
+                {
+                  "name": "Fingertip pulses: press fingertips, lift the heel of the hand",
+                  "baseDose": "2 x 15",
+                  "tip": "like a handstand balance correction",
+                  "dose": "2 x 15 · TIP: like a handstand balance correction"
+                },
+                {
+                  "name": "Wrist push-ups: rock up onto fingers from the floor",
+                  "baseDose": "2 x 10",
+                  "tip": "graduation: smooth, pain-free next day",
+                  "dose": "2 x 10 · TIP: graduation: smooth, pain-free next day"
                 }
               ]
             }
