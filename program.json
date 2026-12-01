@@ -1095,7 +1095,8 @@
                   "name": "Mat",
                   "ladders": [
                     "lStab",
-                    "sidePlank"
+                    "sidePlank",
+                    "farmer"
                   ]
                 },
                 {
@@ -1109,6 +1110,7 @@
               "ladders": [
                 "lStab",
                 "sidePlank",
+                "farmer",
                 "row",
                 "vpull"
               ],
@@ -1158,7 +1160,8 @@
                   "name": "Mat",
                   "ladders": [
                     "glBridge",
-                    "glAbd"
+                    "glAbd",
+                    "ballCurl"
                   ]
                 },
                 {
@@ -1177,6 +1180,7 @@
               "ladders": [
                 "glBridge",
                 "glAbd",
+                "ballCurl",
                 "splitSq",
                 "kick"
               ],
@@ -1199,7 +1203,8 @@
                     "pushUp",
                     "bear",
                     "ohp",
-                    "ballRollout"
+                    "ballRollout",
+                    "floorPress"
                   ]
                 }
               ],
@@ -1207,7 +1212,8 @@
                 "pushUp",
                 "bear",
                 "ohp",
-                "ballRollout"
+                "ballRollout",
+                "floorPress"
               ],
               "after": ""
             },
@@ -1306,7 +1312,8 @@
                   "name": "Machines",
                   "ladders": [
                     "legPress",
-                    "legCurl"
+                    "legCurl",
+                    "calf"
                   ]
                 }
               ],
@@ -1314,7 +1321,8 @@
                 "balance",
                 "slRdl",
                 "legPress",
-                "legCurl"
+                "legCurl",
+                "calf"
               ],
               "after": ""
             }
@@ -2893,6 +2901,132 @@
                   "baseDose": "2 x 10",
                   "tip": "graduation: pain-free the next day",
                   "dose": "2 x 10 · TIP: graduation: pain-free the next day"
+                }
+              ]
+            },
+            {
+              "id": "farmer",
+              "baseName": "Optional: Farmer's carry",
+              "name": "Mat · Optional: Farmer's carry",
+              "cue": "Stand tall, shoulders back and down, slow steps. Stop if the left shoulder feels pulled loose.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Farmer's carry, 25 lb each hand",
+                  "baseDose": "3 x 30 steps",
+                  "tip": "no leaning, grip hard",
+                  "dose": "3 x 30 steps · NEEDS DUMBBELLS · TIP: no leaning, grip hard"
+                },
+                {
+                  "name": "Farmer's carry, 35 lb each hand",
+                  "baseDose": "3 x 30 steps",
+                  "tip": "shoulders stay level",
+                  "dose": "3 x 30 steps · NEEDS DUMBBELLS · TIP: shoulders stay level"
+                },
+                {
+                  "name": "Suitcase carry, 25 lb one side",
+                  "baseDose": "3 x 30 steps each side",
+                  "tip": "don't lean toward the weight",
+                  "dose": "3 x 30 steps each side · NEEDS DUMBBELLS · TIP: don't lean toward the weight"
+                },
+                {
+                  "name": "Suitcase carry, 35 lb one side",
+                  "baseDose": "3 x 30 steps each side",
+                  "tip": "graduation: tall and level",
+                  "dose": "3 x 30 steps each side · NEEDS DUMBBELLS · TIP: graduation: tall and level"
+                }
+              ]
+            },
+            {
+              "id": "ballCurl",
+              "baseName": "Optional: Ball hamstring curl",
+              "name": "Mat · Optional: Ball hamstring curl",
+              "cue": "Hips up, ribs down. 2 sets; move on after two sessions without lingering soreness.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Ball bridge hold, heels on the ball",
+                  "baseDose": "3 x 20s",
+                  "tip": "squeeze glutes, ball stays still",
+                  "dose": "3 x 20s · NEEDS BALL · TIP: squeeze glutes, ball stays still"
+                },
+                {
+                  "name": "Ball hamstring curl: bridge up, roll the ball in with your heels",
+                  "baseDose": "2 x 8",
+                  "tip": "hips stay high as the ball rolls in",
+                  "dose": "2 x 8 · NEEDS BALL · TIP: hips stay high as the ball rolls in"
+                },
+                {
+                  "name": "Ball hamstring curl",
+                  "baseDose": "2 x 12",
+                  "tip": "slow roll out",
+                  "dose": "2 x 12 · NEEDS BALL · TIP: slow roll out"
+                },
+                {
+                  "name": "Single-leg ball hamstring curl",
+                  "baseDose": "2 x 6 each",
+                  "tip": "graduation: hips level",
+                  "dose": "2 x 6 each · NEEDS BALL · TIP: graduation: hips level"
+                }
+              ]
+            },
+            {
+              "id": "floorPress",
+              "baseName": "Optional: Close-grip dumbbell floor press",
+              "name": "Mat · Optional: Close-grip dumbbell floor press",
+              "cue": "Elbows close to your sides. Upper arms touch the floor softly, then press.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Floor press, 20 lb dumbbells",
+                  "baseDose": "3 x 10",
+                  "tip": "lower slowly",
+                  "dose": "3 x 10 · NEEDS DUMBBELLS · TIP: lower slowly"
+                },
+                {
+                  "name": "Floor press, 25 lb dumbbells",
+                  "baseDose": "3 x 10",
+                  "tip": "wrists stacked over elbows",
+                  "dose": "3 x 10 · NEEDS DUMBBELLS · TIP: wrists stacked over elbows"
+                },
+                {
+                  "name": "Floor press, 30 lb dumbbells",
+                  "baseDose": "3 x 8",
+                  "tip": "press straight up",
+                  "dose": "3 x 8 · NEEDS DUMBBELLS · TIP: press straight up"
+                },
+                {
+                  "name": "Floor press, 30 lb, 2s pause on the floor",
+                  "baseDose": "3 x 8",
+                  "tip": "graduation: no bounce",
+                  "dose": "3 x 8 · NEEDS DUMBBELLS · TIP: graduation: no bounce"
+                }
+              ]
+            },
+            {
+              "id": "calf",
+              "baseName": "Optional: Calf raises on the leg press",
+              "name": "Machines · Optional: Calf raises on the leg press",
+              "cue": "Balls of your feet on the bottom edge of the plate, knees soft. Slow stretch at the bottom.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Calf raises on the leg press, light",
+                  "baseDose": "2 x 15",
+                  "tip": "full range, slow",
+                  "dose": "2 x 15 · NEEDS LEG PRESS · TIP: full range, slow"
+                },
+                {
+                  "name": "Calf raises on the leg press, moderate",
+                  "baseDose": "2 x 15",
+                  "tip": "pause at the top",
+                  "dose": "2 x 15 · NEEDS LEG PRESS · TIP: pause at the top"
+                },
+                {
+                  "name": "Single-leg calf raises on the leg press",
+                  "baseDose": "2 x 10 each",
+                  "tip": "graduation: smooth both sides",
+                  "dose": "2 x 10 each · NEEDS LEG PRESS · TIP: graduation: smooth both sides"
                 }
               ]
             }
