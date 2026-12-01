@@ -1133,7 +1133,8 @@
                     "rMob",
                     "wrist",
                     "plankCombo",
-                    "hollow"
+                    "hollow",
+                    "crow"
                   ]
                 }
               ],
@@ -1141,7 +1142,8 @@
                 "rMob",
                 "wrist",
                 "plankCombo",
-                "hollow"
+                "hollow",
+                "crow"
               ],
               "after": ""
             },
@@ -3027,6 +3029,39 @@
                   "baseDose": "3 x 30s",
                   "tip": "graduation: steady breathing, no pinch",
                   "dose": "3 x 30s · TIP: graduation: steady breathing, no pinch"
+                }
+              ]
+            },
+            {
+              "id": "crow",
+              "baseName": "Optional: Crow prep",
+              "name": "Mat · Optional: Crow prep",
+              "cue": "Folded mat or pillow in front of your face. Lean forward slowly; fingers spread and grip the floor.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Squat, hands on floor, knees on backs of upper arms, lean until toes feel light",
+                  "baseDose": "3 x 10s",
+                  "tip": "toes stay down, just shift weight",
+                  "dose": "3 x 10s · TIP: toes stay down, just shift weight"
+                },
+                {
+                  "name": "Same position, forehead resting on a folded mat, lift one foot",
+                  "baseDose": "3 x 5 each",
+                  "tip": "forehead takes a little weight",
+                  "dose": "3 x 5 each · TIP: forehead takes a little weight"
+                },
+                {
+                  "name": "Forehead on folded mat, both feet lift",
+                  "baseDose": "3 x 5s",
+                  "tip": "small lift, soft landing",
+                  "dose": "3 x 5s · TIP: small lift, soft landing"
+                },
+                {
+                  "name": "Crow: both feet up, forehead hovering over the mat",
+                  "baseDose": "3 x 5s",
+                  "tip": "graduation: look slightly forward",
+                  "dose": "3 x 5s · TIP: graduation: look slightly forward"
                 }
               ]
             }
