@@ -1455,16 +1455,22 @@
                   "dose": "3 x 3 each leg · NEEDS BALL · TIP: the ball still supports the other shin"
                 },
                 {
-                  "name": "Wall pike lean: feet on wall at 2 ft, shift forward until toes barely touch the wall",
-                  "baseDose": "3 x 6, 2s hold",
-                  "tip": "eyes on the floor between your hands",
-                  "dose": "3 x 6, 2s hold · NEEDS WALL · TIP: eyes on the floor between your hands"
-                },
-                {
-                  "name": "Rocking forward fold: hands 12 in. in front of toes, knees bent, rock until feet go light",
+                  "name": "Pike lean, feet on floor: hands 12 in. in front of toes, knees bent, rock until feet go light",
                   "baseDose": "3 x 6, 2s hold",
                   "tip": "push the floor away, fingertips press",
                   "dose": "3 x 6, 2s hold · TIP: push the floor away, fingertips press"
+                },
+                {
+                  "name": "Pike lean, feet on the low bar: shift forward until toes go light",
+                  "baseDose": "3 x 6, 2s hold",
+                  "tip": "eyes on the floor between your hands",
+                  "dose": "3 x 6, 2s hold · NEEDS LOW BAR · TIP: eyes on the floor between your hands"
+                },
+                {
+                  "name": "Pike lean, feet on wall at 1 ft: shift forward until toes barely touch",
+                  "baseDose": "3 x 6, 2s hold",
+                  "tip": "only as far as you can pause and return",
+                  "dose": "3 x 6, 2s hold · NEEDS WALL · TIP: only as far as you can pause and return"
                 },
                 {
                   "name": "GATED: Small donkey kick, 3s lower, quiet landing",
