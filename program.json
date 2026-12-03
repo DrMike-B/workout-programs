@@ -1449,10 +1449,22 @@
                   "tip": "hips over hands, slow return"
                 },
                 {
-                  "name": "Rock and hold: feet light 2s, lower toes slowly",
-                  "dose": "3 x 6 · TIP: feet go light, toes down slowly",
-                  "baseDose": "3 x 6",
-                  "tip": "feet go light, toes down slowly"
+                  "name": "Ball pike, hips over hands, lift one foot off the ball",
+                  "baseDose": "3 x 3 each leg",
+                  "tip": "the ball still supports the other shin",
+                  "dose": "3 x 3 each leg · NEEDS BALL · TIP: the ball still supports the other shin"
+                },
+                {
+                  "name": "Wall pike lean: feet on wall at 2 ft, shift forward until toes barely touch the wall",
+                  "baseDose": "3 x 6, 2s hold",
+                  "tip": "eyes on the floor between your hands",
+                  "dose": "3 x 6, 2s hold · NEEDS WALL · TIP: eyes on the floor between your hands"
+                },
+                {
+                  "name": "Rocking forward fold: hands 12 in. in front of toes, knees bent, rock until feet go light",
+                  "baseDose": "3 x 6, 2s hold",
+                  "tip": "push the floor away, fingertips press",
+                  "dose": "3 x 6, 2s hold · TIP: push the floor away, fingertips press"
                 },
                 {
                   "name": "GATED: Small donkey kick, 3s lower, quiet landing",
