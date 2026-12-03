@@ -1443,10 +1443,16 @@
                   "dose": "3 x 6 · NEEDS BALL · TIP: graduation: hips up, ribs down, slow return"
                 },
                 {
-                  "name": "Ball pike, hips over hands, 3s return",
-                  "dose": "3 x 6 · NEEDS BALL · TIP: hips over hands, slow return",
+                  "name": "Bent-knee ball pike: knees bent, roll in until hips are high over hands",
+                  "baseDose": "3 x 6, 3s return",
+                  "tip": "eyes on the floor between your hands",
+                  "dose": "3 x 6, 3s return · NEEDS BALL · TIP: eyes on the floor between your hands"
+                },
+                {
+                  "name": "Straight-leg ball pike, hips over hands, 3s return",
+                  "dose": "3 x 6 · NEEDS BALL · TIP: legs as straight as your hamstrings allow",
                   "baseDose": "3 x 6",
-                  "tip": "hips over hands, slow return"
+                  "tip": "legs as straight as your hamstrings allow"
                 },
                 {
                   "name": "Ball pike, hips over hands, lift one foot off the ball",
