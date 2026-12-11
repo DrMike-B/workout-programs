@@ -1956,7 +1956,7 @@
               "id": "plankCombo",
               "name": "Mat · Plank → wall holds",
               "startStep": 0,
-              "cue": "Push the floor away. Stop before the shoulder starts to give.",
+              "cue": "Push the floor away. On the wall: holds only, hands stay planted. Stop before the shoulder starts to give.",
               "steps": [
                 {
                   "name": "Floor plank: 30s hold, then 10 weight shifts",
@@ -1989,46 +1989,46 @@
                   "tip": "test the roller with one foot first"
                 },
                 {
-                  "name": "Feet on wall at 1 ft: 20s hold only",
-                  "dose": "3 sets · NEEDS WALL · TIP: press toes into the wall, just hold",
-                  "baseDose": "3 sets",
-                  "tip": "press toes into the wall, just hold"
-                },
-                {
-                  "name": "Feet on wall at 1 ft: 20s hold, then 6 shoulder taps each side",
-                  "dose": "3 sets · NEEDS WALL · TIP: hands stay planted, only one hand lifts",
-                  "baseDose": "3 sets",
-                  "tip": "hands stay planted, only one hand lifts"
-                },
-                {
-                  "name": "Feet on wall at 2 ft: 20s hold, then 4 shoulder taps each side",
-                  "dose": "3 sets · NEEDS WALL · TIP: fewer taps, slower taps",
-                  "baseDose": "3 sets",
-                  "tip": "fewer taps, slower taps"
-                },
-                {
-                  "name": "Feet on wall at 3 ft: 20s hold, then 3 shoulder taps each side",
-                  "dose": "3 sets · NEEDS WALL · TIP: graduation: walk feet down, never drop",
-                  "baseDose": "3 sets",
-                  "tip": "graduation: walk feet down, never drop"
-                },
-                {
-                  "name": "Feet at 3 ft on the wall",
-                  "dose": "3 x 30s · NEEDS WALL · TIP: longer hold at a familiar height",
-                  "baseDose": "3 x 30s",
-                  "tip": "longer hold at a familiar height"
-                },
-                {
-                  "name": "Feet at 4 ft",
-                  "dose": "3 x 20s · NEEDS WALL · TIP: hands a bit closer to the wall",
+                  "name": "Feet on wall at 1 ft: hold",
                   "baseDose": "3 x 20s",
-                  "tip": "hands a bit closer to the wall"
+                  "tip": "press toes into the wall, just hold",
+                  "dose": "3 x 20s · NEEDS WALL · TIP: press toes into the wall, just hold"
                 },
                 {
-                  "name": "Feet at 4 ft",
-                  "dose": "3 x 30s · NEEDS WALL · TIP: push tall the whole time",
+                  "name": "Feet on wall at 1 ft: hold",
                   "baseDose": "3 x 30s",
-                  "tip": "push tall the whole time"
+                  "tip": "push the floor away the whole time",
+                  "dose": "3 x 30s · NEEDS WALL · TIP: push the floor away the whole time"
+                },
+                {
+                  "name": "Feet on wall at 2 ft: hold",
+                  "baseDose": "3 x 20s",
+                  "tip": "hands planted, only feet walk up",
+                  "dose": "3 x 20s · NEEDS WALL · TIP: hands planted, only feet walk up"
+                },
+                {
+                  "name": "Feet on wall at 2 ft: hold",
+                  "baseDose": "3 x 30s",
+                  "tip": "ribs down, back long",
+                  "dose": "3 x 30s · NEEDS WALL · TIP: ribs down, back long"
+                },
+                {
+                  "name": "Feet on wall at 3 ft: hold",
+                  "baseDose": "3 x 20s",
+                  "tip": "hands a bit closer to the wall",
+                  "dose": "3 x 20s · NEEDS WALL · TIP: hands a bit closer to the wall"
+                },
+                {
+                  "name": "Feet on wall at 3 ft: hold",
+                  "baseDose": "3 x 30s",
+                  "tip": "walk feet down, never drop",
+                  "dose": "3 x 30s · NEEDS WALL · TIP: walk feet down, never drop"
+                },
+                {
+                  "name": "Feet on wall at 4 ft: hold",
+                  "baseDose": "3 x 20s",
+                  "tip": "push tall the whole time",
+                  "dose": "3 x 20s · NEEDS WALL · TIP: push tall the whole time"
                 },
                 {
                   "name": "GATED: Wall L-hold, hips stacked over hands",
