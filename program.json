@@ -2031,10 +2031,10 @@
                   "dose": "3 x 20s · NEEDS WALL · TIP: push tall the whole time"
                 },
                 {
-                  "name": "GATED: Wall L-hold, hips stacked over hands",
-                  "dose": "3 x 20s · NEEDS WALL · TIP: only after 4 weeks with no left-shoulder episodes",
-                  "baseDose": "3 x 20s",
-                  "tip": "only after 4 weeks with no left-shoulder episodes"
+                  "name": "GATED: Wall L-hold: hands where your heels land sitting against the wall, walk feet up to hip height",
+                  "dose": "3 x 10-20s · NEEDS WALL · TIP: only after 4 weeks with no left-shoulder episodes; walk down, never drop",
+                  "baseDose": "3 x 10-20s",
+                  "tip": "only after 4 weeks with no left-shoulder episodes; walk down, never drop"
                 }
               ],
               "baseName": "Plank → wall holds",
@@ -2433,7 +2433,7 @@
               "id": "kick",
               "baseName": "Glute kickback machine",
               "name": "Machines · Glute kickback machine",
-              "cue": "Chest on the pad, hips square. Push through the heel; stop before your back arches.",
+              "cue": "Chest on the pad, hips square. Push through the heel; stop before your back arches. Machine taken? Kneeling single-leg kickbacks, band or ankle weight, same sets.",
               "startStep": 0,
               "steps": [
                 {
