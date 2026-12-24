@@ -1047,10 +1047,12 @@
           ],
           "days": [
             {
-              "name": "1A: Push · Mat → Machines · BRING: MAT, WALL, DIP BARS, ASSISTED PULL-UP/DIP MACHINE",
+              "name": "1A: Push · Mat → Machines · BRING: MAT, WALL, BENCH, BOX, DIP BARS, ASSISTED PULL-UP/DIP MACHINE",
               "gear": [
                 "MAT",
                 "WALL",
+                "BENCH",
+                "BOX",
                 "DIP BARS",
                 "ASSISTED PULL-UP/DIP MACHINE"
               ],
@@ -1189,14 +1191,15 @@
               "after": ""
             },
             {
-              "name": "1B: Push · Mat · BRING: MAT, WALL, BALL, DUMBBELLS, BARBELL, BENCH",
+              "name": "1B: Push · Mat · BRING: MAT, WALL, BALL, DUMBBELLS, BARBELL, BENCH, LOW BAR",
               "gear": [
                 "MAT",
                 "WALL",
                 "BALL",
                 "DUMBBELLS",
                 "BARBELL",
-                "BENCH"
+                "BENCH",
+                "LOW BAR"
               ],
               "sections": [
                 {
@@ -1385,22 +1388,22 @@
                   "tip": "feet closer = more on shoulders"
                 },
                 {
-                  "name": "Pike push-ups, feet on wall at 1 ft",
-                  "dose": "3 x 5 · NEEDS WALL · TIP: set feet at the mark first",
+                  "name": "Pike push-ups, feet on the bench, legs as straight as comfortable",
                   "baseDose": "3 x 5",
-                  "tip": "set feet at the mark first"
+                  "tip": "walk hands in until hips are high",
+                  "dose": "3 x 5 · NEEDS BENCH · TIP: walk hands in until hips are high"
                 },
                 {
-                  "name": "Pike push-ups, feet on wall at 2 ft",
-                  "dose": "3 x 5 · NEEDS WALL · TIP: hips high over hands",
-                  "baseDose": "3 x 5",
-                  "tip": "hips high over hands"
+                  "name": "Pike push-ups, feet on the bench",
+                  "baseDose": "3 x 8",
+                  "tip": "same form, more reps",
+                  "dose": "3 x 8 · NEEDS BENCH · TIP: same form, more reps"
                 },
                 {
-                  "name": "Wall L-pike push-ups, hips over hands",
-                  "dose": "3 x 3 · NEEDS WALL · TIP: graduation: hips over hands, slow",
-                  "baseDose": "3 x 3",
-                  "tip": "graduation: hips over hands, slow"
+                  "name": "Box pike push-ups: feet on the 20\" box, hips over hands",
+                  "baseDose": "3 x 5",
+                  "tip": "graduation: slow lowering, head lands in front of hands",
+                  "dose": "3 x 5 · NEEDS BOX · TIP: graduation: slow lowering, head lands in front of hands"
                 }
               ],
               "baseName": "Pike push-ups",
