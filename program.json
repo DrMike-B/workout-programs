@@ -1361,12 +1361,6 @@
                   "tip": "lower halfway, then press"
                 },
                 {
-                  "name": "Bench-kneeling pike push-ups: knees on the bench, hands on the floor",
-                  "baseDose": "3 x 5",
-                  "tip": "hips over shoulders, head lands in front of hands",
-                  "dose": "3 x 5 · NEEDS BENCH · TIP: hips over shoulders, head lands in front of hands"
-                },
-                {
                   "name": "Full pike push-ups",
                   "dose": "3 x 5 · TIP: head lightly touches, no bouncing",
                   "baseDose": "3 x 5",
@@ -1377,6 +1371,12 @@
                   "dose": "3 x 8 · TIP: smooth, no bouncing",
                   "baseDose": "3 x 8",
                   "tip": "smooth, no bouncing"
+                },
+                {
+                  "name": "Bench-kneeling pike push-ups: knees on the bench, hands on the floor",
+                  "baseDose": "3 x 5",
+                  "tip": "hips over shoulders, head lands in front of hands",
+                  "dose": "3 x 5 · NEEDS BENCH · TIP: hips over shoulders, head lands in front of hands"
                 },
                 {
                   "name": "Pike push-ups, feet walked in close",
