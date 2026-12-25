@@ -1507,7 +1507,7 @@
             {
               "id": "legLowers",
               "name": "Mat · Leg lowers → pike compression",
-              "cue": "Lower back down on the lying steps; sit tall, knees straight on the seated steps. Stop 1–2 reps short.",
+              "cue": "Lower back down on the lying steps; sit tall, knees straight on the seated steps. Last set: to form failure (lower back lifts).",
               "startStep": 0,
               "steps": [
                 {
@@ -1909,7 +1909,7 @@
             {
               "id": "sidePlank",
               "name": "Mat · Side plank (forearm)",
-              "cue": "Elbow under shoulder, hips high. Stop 1–2 reps short.",
+              "cue": "Elbow under shoulder, hips high. Last set: to form failure (hips sag).",
               "startStep": 0,
               "steps": [
                 {
@@ -2099,7 +2099,7 @@
             {
               "id": "hollow",
               "name": "Mat · Hollow hold",
-              "cue": "Lower back pressed to the floor. Shorten before you arch. Stop 1–2 reps short.",
+              "cue": "Lower back pressed to the floor. Shorten before you arch. Last set: to form failure (lower back lifts).",
               "startStep": 1,
               "steps": [
                 {
@@ -2647,7 +2647,7 @@
               "id": "birdDog",
               "baseName": "Bird dog → plank bird dog",
               "name": "Mat · Bird dog → plank bird dog",
-              "cue": "Hips level, reach long, slow. Push the floor away with the planted hand. Stop 1–2 reps short.",
+              "cue": "Hips level, reach long, slow. Push the floor away with the planted hand. Last set: to form failure (hips rock or tilt).",
               "startStep": 0,
               "steps": [
                 {
@@ -2878,7 +2878,7 @@
               "id": "rMobQuick",
               "baseName": "Right shoulder quick drill",
               "name": "Mat · Right shoulder quick drill",
-              "cue": "Back and ribs stay on the wall. Raise the arms only as high as they do.",
+              "cue": "Back and ribs stay on the wall. Raise the arms only as high as they do. Last set: to form failure (back or ribs leave the wall).",
               "startStep": 0,
               "steps": [
                 {
