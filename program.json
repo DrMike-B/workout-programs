@@ -1026,7 +1026,8 @@
       "name": "Shoulders & Inversions",
       "rules": {
         "moveOn": "Hit the target with clean form 2 sessions in a row.",
-        "regress": "Pain, a giving-out feeling, form breaking down, or can't reach the bottom of the range. Also regress if you have to arch your back to reach the position."
+        "regress": "Pain, a giving-out feeling, form breaking down, or can't reach the bottom of the range. Also regress if you have to arch your back to reach the position.",
+        "failure": "Form failure = stop at the first rep that slows, shakes or changes shape (shrugging, arching, elbows flaring)."
       },
       "phases": [
         {
@@ -1336,7 +1337,7 @@
             {
               "id": "pikePushup",
               "name": "Mat · Pike push-ups",
-              "cue": "Head lands in front of hands. Elbows back at 45°.",
+              "cue": "Head lands in front of hands. Elbows back at 45°. Stop 1–2 reps short.",
               "startStep": 1,
               "steps": [
                 {
@@ -1412,7 +1413,7 @@
             {
               "id": "ballRollout",
               "name": "Mat · Ball rollout → donkey kicks",
-              "cue": "Ribs down, back flat. On the ball pike steps, push the floor away; don't sink between your shoulders.",
+              "cue": "Ribs down, back flat. On the ball pike steps, push the floor away; don't sink between your shoulders. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -1506,7 +1507,7 @@
             {
               "id": "legLowers",
               "name": "Mat · Leg lowers → pike compression",
-              "cue": "Lower back down on the lying steps; sit tall, knees straight on the seated steps.",
+              "cue": "Lower back down on the lying steps; sit tall, knees straight on the seated steps. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -1564,7 +1565,7 @@
             {
               "id": "ohp",
               "name": "Mat · Half-kneeling dumbbell press",
-              "cue": "Half-kneeling. Press only as high as ribs stay down.",
+              "cue": "Half-kneeling. Press only as high as ribs stay down. Stop 1–2 reps short.",
               "startStep": 1,
               "steps": [
                 {
@@ -1610,7 +1611,7 @@
             {
               "id": "dipSupport",
               "name": "Machines · Dip support → L-sit",
-              "cue": "Arms locked, shoulders pushed down. Use the steps, no jumping.",
+              "cue": "Arms locked, shoulders pushed down. Use the steps, no jumping. Stop 1–2 reps short.",
               "startStep": 1,
               "steps": [
                 {
@@ -1656,7 +1657,7 @@
             {
               "id": "dips",
               "name": "Machines · Assisted dips → dips",
-              "cue": "Less weight on the stack = harder. Only as deep as feels stable.",
+              "cue": "Less weight on the stack = harder. Only as deep as feels stable. Last set: to form failure.",
               "startStep": 1,
               "steps": [
                 {
@@ -1702,7 +1703,7 @@
             {
               "id": "row",
               "name": "Machines · Inverted rows",
-              "cue": "Body straight, chest to the bar.",
+              "cue": "Body straight, chest to the bar. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -1742,7 +1743,7 @@
             {
               "id": "vpull",
               "name": "Machines · Pulldown → assisted pull-ups",
-              "cue": "Shoulders down first, then pull. Step up, never jump.",
+              "cue": "Shoulders down first, then pull. Step up, never jump. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -1788,7 +1789,7 @@
             {
               "id": "ytw",
               "name": "Bench · Y-T-W raises",
-              "cue": "Face down on incline bench. Slow, thumbs up.",
+              "cue": "Face down on incline bench. Slow, thumbs up. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -1828,7 +1829,7 @@
             {
               "id": "saHold",
               "name": "Mat · Single-arm overhead hold",
-              "cue": "One arm at a time. Hold only as high as your back stays flat.",
+              "cue": "One arm at a time. Hold only as high as your back stays flat. Stop 1–2 reps short.",
               "startStep": 1,
               "steps": [
                 {
@@ -1863,7 +1864,7 @@
               "id": "lStab",
               "baseName": "Left shoulder stability",
               "name": "Mat · Left shoulder stability",
-              "cue": "Left shoulder: strength, not stretch. Light and slow.",
+              "cue": "Left shoulder: strength, not stretch. Light and slow. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -1908,7 +1909,7 @@
             {
               "id": "sidePlank",
               "name": "Mat · Side plank (forearm)",
-              "cue": "Elbow under shoulder, hips high.",
+              "cue": "Elbow under shoulder, hips high. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -1937,7 +1938,7 @@
               "id": "supHang",
               "name": "Machines · Supported hang",
               "startStep": 0,
-              "cue": "Feet stay on floor. Shoulders active, never sink.",
+              "cue": "Feet stay on floor. Shoulders active, never sink. Stop 1–2 reps short.",
               "steps": [
                 {
                   "name": "Supported hang, most weight on feet",
@@ -1965,7 +1966,7 @@
               "id": "plankCombo",
               "name": "Mat · Plank → wall holds",
               "startStep": 0,
-              "cue": "Push the floor away. On the wall: holds only, hands stay planted. Stop before the shoulder starts to give.",
+              "cue": "Push the floor away. On the wall: holds only, hands stay planted. Stop before the shoulder starts to give. Stop 1–2 reps short.",
               "steps": [
                 {
                   "name": "Floor plank: 30s hold, then 10 weight shifts",
@@ -2053,7 +2054,7 @@
               "id": "pikeCombo",
               "baseName": "Pike hold + shrugs",
               "name": "Mat · Pike hold + shrugs",
-              "cue": "Hold, then shrug in the same set. Elbows locked.",
+              "cue": "Hold, then shrug in the same set. Elbows locked. Stop 1–2 reps short.",
               "startStep": 2,
               "steps": [
                 {
@@ -2098,7 +2099,7 @@
             {
               "id": "hollow",
               "name": "Mat · Hollow hold",
-              "cue": "Lower back pressed to the floor. Shorten before you arch.",
+              "cue": "Lower back pressed to the floor. Shorten before you arch. Stop 1–2 reps short.",
               "startStep": 1,
               "steps": [
                 {
@@ -2202,7 +2203,7 @@
             {
               "id": "headstandPrep",
               "name": "Mat · Forearm headstand prep",
-              "cue": "Forearms carry the weight. Head hangs off the floor, back long. Any neck pain: stop.",
+              "cue": "Forearms carry the weight. Head hangs off the floor, back long. Any neck pain: stop. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2261,7 +2262,7 @@
               "id": "sitThrough",
               "baseName": "Sit-through",
               "name": "Mat · Sit-through",
-              "cue": "Support hand beside your hip, never behind you. Slow and controlled; stop if the shoulder feels unsteady.",
+              "cue": "Support hand beside your hip, never behind you. Slow and controlled; stop if the shoulder feels unsteady. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2352,7 +2353,7 @@
               "id": "glBridge",
               "baseName": "Glute bridge",
               "name": "Mat · Glute bridge",
-              "cue": "Ribs down, tuck the pelvis at the top. Squeeze glutes, don't arch your back.",
+              "cue": "Ribs down, tuck the pelvis at the top. Squeeze glutes, don't arch your back. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -2397,7 +2398,7 @@
               "id": "glAbd",
               "baseName": "Side glutes",
               "name": "Mat · Side glutes",
-              "cue": "Hips stacked, slight forward tilt of the top hip. Slow.",
+              "cue": "Hips stacked, slight forward tilt of the top hip. Slow. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -2442,7 +2443,7 @@
               "id": "kick",
               "baseName": "Glute kickback machine",
               "name": "Machines · Glute kickback machine",
-              "cue": "Chest on the pad, hips square. Push through the heel; stop before your back arches. Machine taken? Kneeling single-leg kickbacks, band or ankle weight, same sets.",
+              "cue": "Chest on the pad, hips square. Push through the heel; stop before your back arches. Machine taken? Kneeling single-leg kickbacks, band or ankle weight, same sets. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -2481,7 +2482,7 @@
               "id": "splitSq",
               "baseName": "Split squat",
               "name": "Bench · Split squat",
-              "cue": "Lean slightly forward, push through the front heel. 2 sets only. Move on after two sessions with no soreness lasting more than two days.",
+              "cue": "Lean slightly forward, push through the front heel. 2 sets only. Move on after two sessions with no soreness lasting more than two days. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2538,7 +2539,7 @@
               "id": "slRdl",
               "baseName": "Single-leg Romanian deadlift",
               "name": "Bench · Single-leg Romanian deadlift",
-              "cue": "Hinge at the hip, back flat. 2 sets only. Move on after two sessions with no soreness lasting more than two days.",
+              "cue": "Hinge at the hip, back flat. 2 sets only. Move on after two sessions with no soreness lasting more than two days. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2589,7 +2590,7 @@
               "id": "pushUp",
               "baseName": "Push-up progression",
               "name": "Mat · Push-up progression",
-              "cue": "Elbows at 45°, body straight. At the top, push away so your shoulder blades spread.",
+              "cue": "Elbows at 45°, body straight. At the top, push away so your shoulder blades spread. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -2646,7 +2647,7 @@
               "id": "birdDog",
               "baseName": "Bird dog → plank bird dog",
               "name": "Mat · Bird dog → plank bird dog",
-              "cue": "Hips level, reach long, slow. Push the floor away with the planted hand.",
+              "cue": "Hips level, reach long, slow. Push the floor away with the planted hand. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2679,7 +2680,7 @@
               "id": "facePull",
               "baseName": "High row to face",
               "name": "Machines · High row to face",
-              "cue": "Elbows stay below shoulder height. Don't force the rotation, especially on the left.",
+              "cue": "Elbows stay below shoulder height. Don't force the rotation, especially on the left. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2745,7 +2746,7 @@
               "id": "legPress",
               "baseName": "Leg press",
               "name": "Machines · Leg press",
-              "cue": "Back flat on the pad. Don't let your lower back round at the bottom.",
+              "cue": "Back flat on the pad. Don't let your lower back round at the bottom. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -2811,7 +2812,7 @@
               "id": "bear",
               "baseName": "Bear hold → bear crawl",
               "name": "Mat · Bear hold → bear crawl",
-              "cue": "Knees an inch off the floor, back flat. Slow, quiet steps; push the floor away.",
+              "cue": "Knees an inch off the floor, back flat. Slow, quiet steps; push the floor away. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2844,7 +2845,7 @@
               "id": "legCurl",
               "baseName": "Leg curl machine",
               "name": "Machines · Leg curl machine",
-              "cue": "Hips stay pressed down. Slow lowering. 2 sets; move on after two sessions without lingering soreness.",
+              "cue": "Hips stay pressed down. Slow lowering. 2 sets; move on after two sessions without lingering soreness. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -2943,7 +2944,7 @@
               "id": "ballCurl",
               "baseName": "Optional: Ball hamstring curl",
               "name": "Mat · Optional: Ball hamstring curl",
-              "cue": "Hips up, ribs down. 2 sets; move on after two sessions without lingering soreness.",
+              "cue": "Hips up, ribs down. 2 sets; move on after two sessions without lingering soreness. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -2976,7 +2977,7 @@
               "id": "floorPress",
               "baseName": "Optional: Close-grip dumbbell floor press",
               "name": "Mat · Optional: Close-grip dumbbell floor press",
-              "cue": "Elbows close to your sides. Upper arms touch the floor softly, then press.",
+              "cue": "Elbows close to your sides. Upper arms touch the floor softly, then press. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -3009,7 +3010,7 @@
               "id": "calf",
               "baseName": "Optional: Calf raises on the leg press",
               "name": "Machines · Optional: Calf raises on the leg press",
-              "cue": "Balls of your feet on the bottom edge of the plate, knees soft. Slow stretch at the bottom.",
+              "cue": "Balls of your feet on the bottom edge of the plate, knees soft. Slow stretch at the bottom. Last set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
@@ -3036,7 +3037,7 @@
               "id": "superman",
               "baseName": "Optional: Superman hold",
               "name": "Mat · Optional: Superman hold",
-              "cue": "Lift low, not high. Glutes squeezed, eyes on the floor. Stop if your lower back pinches.",
+              "cue": "Lift low, not high. Glutes squeezed, eyes on the floor. Stop if your lower back pinches. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
@@ -3069,7 +3070,7 @@
               "id": "crow",
               "baseName": "Optional: Crow prep",
               "name": "Mat · Optional: Crow prep",
-              "cue": "Folded mat or pillow in front of your face. Lean forward slowly; fingers spread and grip the floor.",
+              "cue": "Folded mat or pillow in front of your face. Lean forward slowly; fingers spread and grip the floor. Stop 1–2 reps short.",
               "startStep": 0,
               "steps": [
                 {
