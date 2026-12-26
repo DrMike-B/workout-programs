@@ -1048,7 +1048,7 @@
           ],
           "days": [
             {
-              "name": "1A: Push · Mat → Machines · BRING: MAT, WALL, BENCH, BOX, DIP BARS, ASSISTED PULL-UP/DIP MACHINE",
+              "name": "1A: Push · Mat → Machines · BRING — MAT, WALL, BENCH, BOX, DIP BARS, ASSISTED PULL-UP/DIP MACHINE",
               "gear": [
                 "MAT",
                 "WALL",
@@ -1084,7 +1084,7 @@
               "after": ""
             },
             {
-              "name": "2A: Pull · Mat → Machines · BRING: MAT, DUMBBELLS, KETTLEBELL, RACK BAR, PULLDOWN MACHINE, ASSISTED PULL-UP/DIP MACHINE",
+              "name": "2A: Pull · Mat → Machines · BRING — MAT, DUMBBELLS, KETTLEBELL, RACK BAR, PULLDOWN MACHINE, ASSISTED PULL-UP/DIP MACHINE",
               "gear": [
                 "MAT",
                 "DUMBBELLS",
@@ -1120,7 +1120,7 @@
               "after": ""
             },
             {
-              "name": "3A: Skill & Core · Mat · BRING: MAT, WALL, FOAM ROLLER, DOWEL, BENCH, LOW BAR",
+              "name": "3A: Skill & Core · Mat · BRING — MAT, WALL, FOAM ROLLER, DOWEL, BENCH, LOW BAR",
               "gear": [
                 "MAT",
                 "WALL",
@@ -1151,7 +1151,7 @@
               "after": ""
             },
             {
-              "name": "4A: Legs & Glutes · Mat → Bench → Machines · BRING: MAT, BAND, BALL, DUMBBELLS, BENCH, GLUTE MACHINE",
+              "name": "4A: Legs & Glutes · Mat → Bench → Machines · BRING — MAT, BAND, BALL, DUMBBELLS, BENCH, GLUTE MACHINE",
               "gear": [
                 "MAT",
                 "BAND",
@@ -1192,7 +1192,7 @@
               "after": ""
             },
             {
-              "name": "1B: Push · Mat · BRING: MAT, WALL, BALL, DUMBBELLS, BARBELL, BENCH, LOW BAR",
+              "name": "1B: Push · Mat · BRING — MAT, WALL, BALL, DUMBBELLS, BARBELL, BENCH, LOW BAR",
               "gear": [
                 "MAT",
                 "WALL",
@@ -1224,7 +1224,7 @@
               "after": ""
             },
             {
-              "name": "2B: Pull · Mat → Bench → Machines · BRING: MAT, BAND, DUMBBELLS, BENCH, RACK BAR, CABLE",
+              "name": "2B: Pull · Mat → Bench → Machines · BRING — MAT, BAND, DUMBBELLS, BENCH, RACK BAR, CABLE",
               "gear": [
                 "MAT",
                 "BAND",
@@ -1265,7 +1265,7 @@
               "after": ""
             },
             {
-              "name": "3B: Skill & Core · Mat · BRING: MAT, WALL, BAND",
+              "name": "3B: Skill & Core · Mat · BRING — MAT, WALL, BAND",
               "gear": [
                 "MAT",
                 "WALL",
@@ -1293,7 +1293,7 @@
               "after": ""
             },
             {
-              "name": "4B: Legs & Glutes · Mat → Bench → Machines · BRING: MAT, WALL, DUMBBELLS, LEG PRESS, LEG CURL MACHINE",
+              "name": "4B: Legs & Glutes · Mat → Bench → Machines · BRING — MAT, WALL, DUMBBELLS, LEG PRESS, LEG CURL MACHINE",
               "gear": [
                 "MAT",
                 "WALL",
