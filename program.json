@@ -1025,7 +1025,7 @@
     "handstand": {
       "name": "Shoulders & Inversions",
       "rules": {
-        "moveOn": "Hit the target with clean form 2 sessions in a row.",
+        "moveOn": "Hit the aim with clean form 2 sessions in a row. TF = to form failure.",
         "regress": "Pain, a giving-out feeling, form breaking down, or can't reach the bottom of the range. Also regress if you have to arch your back to reach the position.",
         "failure": "Form failure = stop at the first rep that slows, shakes or changes shape (shrugging, arching, elbows flaring)."
       },
@@ -1515,55 +1515,55 @@
             {
               "id": "legLowers",
               "name": "Mat · Leg lowers → pike compression",
-              "cue": "Lower back down on the lying steps; sit tall, knees straight on the seated steps. Last set: to form failure (lower back lifts).",
+              "cue": "Lower back down on the lying steps; sit tall, knees straight on the seated steps. Every set: to form failure (lower back lifts).",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Reverse crunch, 3s lowering",
-                  "dose": "3 x 6 · TIP: knees curl in, 3s lowering",
-                  "baseDose": "3 x 6",
+                  "dose": "3 x TF (aim 6) · TIP: knees curl in, 3s lowering",
+                  "baseDose": "3 x TF (aim 6)",
                   "tip": "knees curl in, 3s lowering"
                 },
                 {
                   "name": "Bent-knee leg lowers, tap heels",
-                  "dose": "3 x 8 · TIP: tap heels, keep the back flat",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · TIP: tap heels, keep the back flat",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "tap heels, keep the back flat"
                 },
                 {
                   "name": "Single straight-leg lowers",
-                  "dose": "3 x 6 each · TIP: other knee bent, foot on floor",
-                  "baseDose": "3 x 6 each",
+                  "dose": "3 x TF (aim 6) each · TIP: other knee bent, foot on floor",
+                  "baseDose": "3 x TF (aim 6) each",
                   "tip": "other knee bent, foot on floor"
                 },
                 {
                   "name": "Both straight legs, 4s lower",
-                  "dose": "3 x 6 · TIP: lower only as far as back stays down",
-                  "baseDose": "3 x 6",
+                  "dose": "3 x TF (aim 6) · TIP: lower only as far as back stays down",
+                  "baseDose": "3 x TF (aim 6)",
                   "tip": "lower only as far as back stays down"
                 },
                 {
                   "name": "Single-leg lifts, hands by knees",
-                  "dose": "3 x 6 each · TIP: lift the heel an inch",
-                  "baseDose": "3 x 6 each",
+                  "dose": "3 x TF (aim 6) each · TIP: lift the heel an inch",
+                  "baseDose": "3 x TF (aim 6) each",
                   "tip": "lift the heel an inch"
                 },
                 {
                   "name": "Single-leg lifts, hands by hips",
-                  "dose": "3 x 8 each · TIP: hands closer, harder",
-                  "baseDose": "3 x 8 each",
+                  "dose": "3 x TF (aim 8) each · TIP: hands closer, harder",
+                  "baseDose": "3 x TF (aim 8) each",
                   "tip": "hands closer, harder"
                 },
                 {
                   "name": "Both legs, hands by knees",
-                  "dose": "3 x 8 · TIP: both heels lift together",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · TIP: both heels lift together",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "both heels lift together"
                 },
                 {
                   "name": "Both legs, hands by hips",
-                  "dose": "3 x 10 · TIP: graduation: hands by hips",
-                  "baseDose": "3 x 10",
+                  "dose": "3 x TF (aim 10) · TIP: graduation: hands by hips",
+                  "baseDose": "3 x TF (aim 10)",
                   "tip": "graduation: hands by hips"
                 }
               ],
@@ -1665,43 +1665,43 @@
             {
               "id": "dips",
               "name": "Machines · Assisted dips → dips",
-              "cue": "Less weight on the stack = harder. Only as deep as feels stable. Last set: to form failure.",
+              "cue": "Less weight on the stack = harder. Only as deep as feels stable. Every set: to form failure.",
               "startStep": 1,
               "steps": [
                 {
                   "name": "Assisted dip machine, heavy assist",
-                  "dose": "3 x 8 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: smooth reps, shoulders down",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: smooth reps, shoulders down",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "smooth reps, shoulders down"
                 },
                 {
                   "name": "Assisted dip machine, moderate assist",
-                  "dose": "3 x 6 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: elbows track back, not out",
-                  "baseDose": "3 x 6",
+                  "dose": "3 x TF (aim 6) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: elbows track back, not out",
+                  "baseDose": "3 x TF (aim 6)",
                   "tip": "elbows track back, not out"
                 },
                 {
                   "name": "Assisted dip machine, moderate assist, 3s lowering",
-                  "dose": "3 x 6 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: 3s down, steady push up",
-                  "baseDose": "3 x 6",
+                  "dose": "3 x TF (aim 6) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: 3s down, steady push up",
+                  "baseDose": "3 x TF (aim 6)",
                   "tip": "3s down, steady push up"
                 },
                 {
                   "name": "Assisted dip machine, light assist, 3s lowering",
-                  "dose": "3 x 6 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: light assist, 3s down",
-                  "baseDose": "3 x 6",
+                  "dose": "3 x TF (aim 6) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: light assist, 3s down",
+                  "baseDose": "3 x TF (aim 6)",
                   "tip": "light assist, 3s down"
                 },
                 {
                   "name": "Partial-range dips on bars",
-                  "dose": "3 x 3 · NEEDS DIP BARS · TIP: halfway down, press up",
-                  "baseDose": "3 x 3",
+                  "dose": "3 x TF (aim 3) · NEEDS DIP BARS · TIP: halfway down, press up",
+                  "baseDose": "3 x TF (aim 3)",
                   "tip": "halfway down, press up"
                 },
                 {
                   "name": "Full dips on bars",
-                  "dose": "3 x 3 · NEEDS DIP BARS · TIP: graduation: full range, shoulders down",
-                  "baseDose": "3 x 3",
+                  "dose": "3 x TF (aim 3) · NEEDS DIP BARS · TIP: graduation: full range, shoulders down",
+                  "baseDose": "3 x TF (aim 3)",
                   "tip": "graduation: full range, shoulders down"
                 }
               ],
@@ -1711,37 +1711,37 @@
             {
               "id": "row",
               "name": "Machines · Inverted rows",
-              "cue": "Body straight, chest to the bar. Last set: to form failure.",
+              "cue": "Body straight, chest to the bar. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Rows, bar at chest height",
-                  "dose": "3 x 8 · NEEDS RACK BAR · TIP: squeeze shoulder blades together",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · NEEDS RACK BAR · TIP: squeeze shoulder blades together",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "squeeze shoulder blades together"
                 },
                 {
                   "name": "Rows, bar at waist height",
-                  "dose": "3 x 8 · NEEDS RACK BAR · TIP: walk feet forward a little",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · NEEDS RACK BAR · TIP: walk feet forward a little",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "walk feet forward a little"
                 },
                 {
                   "name": "Rows, bar at hip height",
-                  "dose": "3 x 8 · NEEDS RACK BAR · TIP: pause 1s at the top",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · NEEDS RACK BAR · TIP: pause 1s at the top",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "pause 1s at the top"
                 },
                 {
                   "name": "Rows, bar at hip height",
-                  "dose": "3 x 12 · NEEDS RACK BAR · TIP: more reps, same form",
-                  "baseDose": "3 x 12",
+                  "dose": "3 x TF (aim 12) · NEEDS RACK BAR · TIP: more reps, same form",
+                  "baseDose": "3 x TF (aim 12)",
                   "tip": "more reps, same form"
                 },
                 {
                   "name": "Rows, bar lowered, body nearly horizontal",
-                  "dose": "3 x 8 · NEEDS RACK BAR · TIP: lower bar, harder",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · NEEDS RACK BAR · TIP: lower bar, harder",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "lower bar, harder"
                 }
               ],
@@ -1751,43 +1751,43 @@
             {
               "id": "vpull",
               "name": "Machines · Pulldown → assisted pull-ups",
-              "cue": "Shoulders down first, then pull. Step up, never jump. Last set: to form failure.",
+              "cue": "Shoulders down first, then pull. Step up, never jump. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Lat pulldown, moderate weight",
-                  "dose": "3 x 10 · NEEDS PULLDOWN MACHINE · TIP: pull bar to upper chest",
-                  "baseDose": "3 x 10",
+                  "dose": "3 x TF (aim 10) · NEEDS PULLDOWN MACHINE · TIP: pull bar to upper chest",
+                  "baseDose": "3 x TF (aim 10)",
                   "tip": "pull bar to upper chest"
                 },
                 {
                   "name": "Lat pulldown, heavier",
-                  "dose": "3 x 8 · NEEDS PULLDOWN MACHINE · TIP: control 2s on the way up",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · NEEDS PULLDOWN MACHINE · TIP: control 2s on the way up",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "control 2s on the way up"
                 },
                 {
                   "name": "Assisted pull-up machine, heavy assist",
-                  "dose": "3 x 6 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: step onto the platform, 3s lower",
-                  "baseDose": "3 x 6",
+                  "dose": "3 x TF (aim 6) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: step onto the platform, 3s lower",
+                  "baseDose": "3 x TF (aim 6)",
                   "tip": "step onto the platform, 3s lower"
                 },
                 {
                   "name": "Assisted pull-up machine, heavy assist",
-                  "dose": "3 x 8 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: heavy assist, full range",
-                  "baseDose": "3 x 8",
+                  "dose": "3 x TF (aim 8) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: heavy assist, full range",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "heavy assist, full range"
                 },
                 {
                   "name": "Assisted pull-up machine, moderate assist",
-                  "dose": "3 x 6 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: less assist, same control",
-                  "baseDose": "3 x 6",
+                  "dose": "3 x TF (aim 6) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: less assist, same control",
+                  "baseDose": "3 x TF (aim 6)",
                   "tip": "less assist, same control"
                 },
                 {
                   "name": "Assisted pull-up machine, light assist",
-                  "dose": "3 x 5 · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: graduation: light assist",
-                  "baseDose": "3 x 5",
+                  "dose": "3 x TF (aim 5) · NEEDS ASSISTED PULL-UP/DIP MACHINE · TIP: graduation: light assist",
+                  "baseDose": "3 x TF (aim 5)",
                   "tip": "graduation: light assist"
                 }
               ],
@@ -1917,25 +1917,25 @@
             {
               "id": "sidePlank",
               "name": "Mat · Side plank (forearm)",
-              "cue": "Elbow under shoulder, hips high. Last set: to form failure (hips sag).",
+              "cue": "Elbow under shoulder, hips high. Every set: to form failure (hips sag).",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Knees down",
-                  "dose": "3 x 20s each side · TIP: knees bent, hips forward",
-                  "baseDose": "3 x 20s each side",
+                  "dose": "3 x TF (aim 20s) each side · TIP: knees bent, hips forward",
+                  "baseDose": "3 x TF (aim 20s) each side",
                   "tip": "knees bent, hips forward"
                 },
                 {
                   "name": "Full side plank",
-                  "dose": "3 x 20s each side · TIP: stack feet or stagger them",
-                  "baseDose": "3 x 20s each side",
+                  "dose": "3 x TF (aim 20s) each side · TIP: stack feet or stagger them",
+                  "baseDose": "3 x TF (aim 20s) each side",
                   "tip": "stack feet or stagger them"
                 },
                 {
                   "name": "Full side plank",
-                  "dose": "3 x 30s each side · TIP: body one straight line",
-                  "baseDose": "3 x 30s each side",
+                  "dose": "3 x TF (aim 30s) each side · TIP: body one straight line",
+                  "baseDose": "3 x TF (aim 30s) each side",
                   "tip": "body one straight line"
                 }
               ],
@@ -2107,49 +2107,49 @@
             {
               "id": "hollow",
               "name": "Mat · Hollow hold",
-              "cue": "Lower back pressed to the floor. Shorten before you arch. Last set: to form failure (lower back lifts).",
+              "cue": "Lower back pressed to the floor. Shorten before you arch. Every set: to form failure (lower back lifts).",
               "startStep": 1,
               "steps": [
                 {
                   "name": "Dead bugs only",
-                  "dose": "2 x 8 each side · TIP: opposite arm and leg, slow",
-                  "baseDose": "2 x 8 each side",
+                  "dose": "2 x TF (aim 8) each side · TIP: opposite arm and leg, slow",
+                  "baseDose": "2 x TF (aim 8) each side",
                   "tip": "opposite arm and leg, slow"
                 },
                 {
                   "name": "Tuck hollow hold",
-                  "dose": "3 x 20-30s · TIP: knees to chest, shoulders lifted",
-                  "baseDose": "3 x 20-30s",
+                  "dose": "3 x TF (aim 30s) · TIP: knees to chest, shoulders lifted",
+                  "baseDose": "3 x TF (aim 30s)",
                   "tip": "knees to chest, shoulders lifted"
                 },
                 {
                   "name": "One-leg hollow",
-                  "dose": "3 x 20-30s · TIP: switch the long leg each set",
-                  "baseDose": "3 x 20-30s",
+                  "dose": "3 x TF (aim 30s) · TIP: switch the long leg each set",
+                  "baseDose": "3 x TF (aim 30s)",
                   "tip": "switch the long leg each set"
                 },
                 {
                   "name": "Bent-knee hollow, arms overhead",
-                  "dose": "3 x 20-30s · TIP: arms by ears, knees bent",
-                  "baseDose": "3 x 20-30s",
+                  "dose": "3 x TF (aim 30s) · TIP: arms by ears, knees bent",
+                  "baseDose": "3 x TF (aim 30s)",
                   "tip": "arms by ears, knees bent"
                 },
                 {
                   "name": "Full hollow hold",
-                  "dose": "3 x 30s, flat back · TIP: exhale, ribs down, toes pointed",
-                  "baseDose": "3 x 30s, flat back",
+                  "dose": "3 x TF (aim 30s), flat back · TIP: exhale, ribs down, toes pointed",
+                  "baseDose": "3 x TF (aim 30s), flat back",
                   "tip": "exhale, ribs down, toes pointed"
                 },
                 {
                   "name": "Full hollow hold",
-                  "dose": "3 x 45s · TIP: longer hold, same shape",
-                  "baseDose": "3 x 45s",
+                  "dose": "3 x TF (aim 45s) · TIP: longer hold, same shape",
+                  "baseDose": "3 x TF (aim 45s)",
                   "tip": "longer hold, same shape"
                 },
                 {
                   "name": "Hollow rocks",
-                  "dose": "3 x 10 · TIP: small rocks, keep the shape",
-                  "baseDose": "3 x 10",
+                  "dose": "3 x TF (aim 10) · TIP: small rocks, keep the shape",
+                  "baseDose": "3 x TF (aim 10)",
                   "tip": "small rocks, keep the shape"
                 }
               ],
@@ -2361,44 +2361,44 @@
               "id": "glBridge",
               "baseName": "Glute bridge",
               "name": "Mat · Glute bridge",
-              "cue": "Ribs down, tuck the pelvis at the top. Squeeze glutes, don't arch your back. Last set: to form failure.",
+              "cue": "Ribs down, tuck the pelvis at the top. Squeeze glutes, don't arch your back. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Glute bridge, 2s squeeze at top",
-                  "baseDose": "3 x 12",
+                  "baseDose": "3 x TF (aim 12)",
                   "tip": "push through heels",
-                  "dose": "3 x 12 · TIP: push through heels"
+                  "dose": "3 x TF (aim 12) · TIP: push through heels"
                 },
                 {
                   "name": "Banded glute bridge (band above knees)",
-                  "baseDose": "3 x 12",
+                  "baseDose": "3 x TF (aim 12)",
                   "tip": "knees push out into the band",
-                  "dose": "3 x 12 · NEEDS BAND · TIP: knees push out into the band"
+                  "dose": "3 x TF (aim 12) · NEEDS BAND · TIP: knees push out into the band"
                 },
                 {
                   "name": "Single-leg glute bridge",
-                  "baseDose": "3 x 10 each",
+                  "baseDose": "3 x TF (aim 10) each",
                   "tip": "hips stay level",
-                  "dose": "3 x 10 each · TIP: hips stay level"
+                  "dose": "3 x TF (aim 10) each · TIP: hips stay level"
                 },
                 {
                   "name": "Single-leg glute bridge, 3s hold at top",
-                  "baseDose": "3 x 10 each",
+                  "baseDose": "3 x TF (aim 10) each",
                   "tip": "graduation: slow and level",
-                  "dose": "3 x 10 each · TIP: graduation: slow and level"
+                  "dose": "3 x TF (aim 10) each · TIP: graduation: slow and level"
                 },
                 {
                   "name": "Single-leg bridge, foot on bench",
-                  "baseDose": "3 x 10 each",
+                  "baseDose": "3 x TF (aim 10) each",
                   "tip": "push through the heel",
-                  "dose": "3 x 10 each · NEEDS BENCH · TIP: push through the heel"
+                  "dose": "3 x TF (aim 10) each · NEEDS BENCH · TIP: push through the heel"
                 },
                 {
                   "name": "Single-leg bridge, foot on ball",
-                  "baseDose": "3 x 8 each",
+                  "baseDose": "3 x TF (aim 8) each",
                   "tip": "graduation: ball stays still",
-                  "dose": "3 x 8 each · NEEDS BALL · TIP: graduation: ball stays still"
+                  "dose": "3 x TF (aim 8) each · NEEDS BALL · TIP: graduation: ball stays still"
                 }
               ]
             },
@@ -2406,44 +2406,44 @@
               "id": "glAbd",
               "baseName": "Side glutes",
               "name": "Mat · Side glutes",
-              "cue": "Hips stacked, slight forward tilt of the top hip. Slow. Last set: to form failure.",
+              "cue": "Hips stacked, slight forward tilt of the top hip. Slow. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Clamshell",
-                  "baseDose": "3 x 15 each",
+                  "baseDose": "3 x TF (aim 15) each",
                   "tip": "heels together, knee opens",
-                  "dose": "3 x 15 each · TIP: heels together, knee opens"
+                  "dose": "3 x TF (aim 15) each · TIP: heels together, knee opens"
                 },
                 {
                   "name": "Banded clamshell",
-                  "baseDose": "3 x 15 each",
+                  "baseDose": "3 x TF (aim 15) each",
                   "tip": "don't roll backward",
-                  "dose": "3 x 15 each · NEEDS BAND · TIP: don't roll backward"
+                  "dose": "3 x TF (aim 15) each · NEEDS BAND · TIP: don't roll backward"
                 },
                 {
                   "name": "Side-lying leg raise, toes slightly down",
-                  "baseDose": "3 x 12 each",
+                  "baseDose": "3 x TF (aim 12) each",
                   "tip": "lead with the heel",
-                  "dose": "3 x 12 each · TIP: lead with the heel"
+                  "dose": "3 x TF (aim 12) each · TIP: lead with the heel"
                 },
                 {
                   "name": "Side plank (knees down) with top-leg lift",
-                  "baseDose": "3 x 8 each",
+                  "baseDose": "3 x TF (aim 8) each",
                   "tip": "hips high the whole time",
-                  "dose": "3 x 8 each · TIP: hips high the whole time"
+                  "dose": "3 x TF (aim 8) each · TIP: hips high the whole time"
                 },
                 {
                   "name": "Full side plank with top-leg lift",
-                  "baseDose": "3 x 6 each",
+                  "baseDose": "3 x TF (aim 6) each",
                   "tip": "body one straight line",
-                  "dose": "3 x 6 each · TIP: body one straight line"
+                  "dose": "3 x TF (aim 6) each · TIP: body one straight line"
                 },
                 {
                   "name": "Banded lateral walk, band above knees",
-                  "baseDose": "3 x 12 steps each way",
+                  "baseDose": "3 x TF (aim 12) steps each way",
                   "tip": "graduation: stay low, toes forward",
-                  "dose": "3 x 12 steps each way · NEEDS BAND · TIP: graduation: stay low, toes forward"
+                  "dose": "3 x TF (aim 12) steps each way · NEEDS BAND · TIP: graduation: stay low, toes forward"
                 }
               ]
             },
@@ -2451,38 +2451,38 @@
               "id": "kick",
               "baseName": "Glute kickback machine",
               "name": "Machines · Glute kickback machine",
-              "cue": "Chest on the pad, hips square. Push through the heel; stop before your back arches. Machine taken? Kneeling single-leg kickbacks, band or ankle weight, same sets. Last set: to form failure.",
+              "cue": "Chest on the pad, hips square. Push through the heel; stop before your back arches. Machine taken? Kneeling single-leg kickbacks, band or ankle weight, same sets. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Glute kickback machine, light",
-                  "baseDose": "3 x 12 each",
+                  "baseDose": "3 x TF (aim 12) each",
                   "tip": "find the seat and pad settings",
-                  "dose": "3 x 12 each · NEEDS GLUTE MACHINE · TIP: find the seat and pad settings"
+                  "dose": "3 x TF (aim 12) each · NEEDS GLUTE MACHINE · TIP: find the seat and pad settings"
                 },
                 {
                   "name": "Glute kickback machine, moderate",
-                  "baseDose": "3 x 12 each",
+                  "baseDose": "3 x TF (aim 12) each",
                   "tip": "1s squeeze at the top",
-                  "dose": "3 x 12 each · NEEDS GLUTE MACHINE · TIP: 1s squeeze at the top"
+                  "dose": "3 x TF (aim 12) each · NEEDS GLUTE MACHINE · TIP: 1s squeeze at the top"
                 },
                 {
                   "name": "Glute kickback machine, heavier, slow 3s return",
-                  "baseDose": "3 x 10 each",
+                  "baseDose": "3 x TF (aim 10) each",
                   "tip": "graduation: smooth, no swing",
-                  "dose": "3 x 10 each · NEEDS GLUTE MACHINE · TIP: graduation: smooth, no swing"
+                  "dose": "3 x TF (aim 10) each · NEEDS GLUTE MACHINE · TIP: graduation: smooth, no swing"
                 },
                 {
                   "name": "Glute kickback machine, 2s hold at the top",
-                  "baseDose": "3 x 10 each",
+                  "baseDose": "3 x TF (aim 10) each",
                   "tip": "squeeze hard",
-                  "dose": "3 x 10 each · NEEDS GLUTE MACHINE · TIP: squeeze hard"
+                  "dose": "3 x TF (aim 10) each · NEEDS GLUTE MACHINE · TIP: squeeze hard"
                 },
                 {
                   "name": "Glute kickback machine, heavier, 2s hold",
-                  "baseDose": "3 x 10 each",
+                  "baseDose": "3 x TF (aim 10) each",
                   "tip": "graduation: smooth, back flat",
-                  "dose": "3 x 10 each · NEEDS GLUTE MACHINE · TIP: graduation: smooth, back flat"
+                  "dose": "3 x TF (aim 10) each · NEEDS GLUTE MACHINE · TIP: graduation: smooth, back flat"
                 }
               ]
             },
@@ -2598,56 +2598,56 @@
               "id": "pushUp",
               "baseName": "Push-up progression",
               "name": "Mat · Push-up progression",
-              "cue": "Elbows at 45°, body straight. At the top, push away so your shoulder blades spread. Last set: to form failure.",
+              "cue": "Elbows at 45°, body straight. At the top, push away so your shoulder blades spread. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Wall push-up plus",
-                  "baseDose": "2 x 10",
+                  "baseDose": "2 x TF (aim 10)",
                   "tip": "push the wall away at the top",
-                  "dose": "2 x 10 · NEEDS WALL · TIP: push the wall away at the top"
+                  "dose": "2 x TF (aim 10) · NEEDS WALL · TIP: push the wall away at the top"
                 },
                 {
                   "name": "Wall push-up plus",
-                  "baseDose": "2 x 15",
+                  "baseDose": "2 x TF (aim 15)",
                   "tip": "pause 1s at the push-away",
-                  "dose": "2 x 15 · NEEDS WALL · TIP: pause 1s at the push-away"
+                  "dose": "2 x TF (aim 15) · NEEDS WALL · TIP: pause 1s at the push-away"
                 },
                 {
                   "name": "Wall push-up plus, feet farther from the wall",
-                  "baseDose": "2 x 12",
+                  "baseDose": "2 x TF (aim 12)",
                   "tip": "body stays straight",
-                  "dose": "2 x 12 · NEEDS WALL · TIP: body stays straight"
+                  "dose": "2 x TF (aim 12) · NEEDS WALL · TIP: body stays straight"
                 },
                 {
                   "name": "Incline push-up plus, hands on bench",
-                  "baseDose": "3 x 8",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "chest to the bench edge",
-                  "dose": "3 x 8 · NEEDS BENCH · TIP: chest to the bench edge"
+                  "dose": "3 x TF (aim 8) · NEEDS BENCH · TIP: chest to the bench edge"
                 },
                 {
                   "name": "Knee push-ups",
-                  "baseDose": "3 x 8",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "hips in line with shoulders",
-                  "dose": "3 x 8 · TIP: hips in line with shoulders"
+                  "dose": "3 x TF (aim 8) · TIP: hips in line with shoulders"
                 },
                 {
                   "name": "Full push-ups",
-                  "baseDose": "3 x 5",
+                  "baseDose": "3 x TF (aim 5)",
                   "tip": "slow lowering",
-                  "dose": "3 x 5 · TIP: slow lowering"
+                  "dose": "3 x TF (aim 5) · TIP: slow lowering"
                 },
                 {
                   "name": "Full push-ups",
-                  "baseDose": "3 x 8",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "same form, more reps",
-                  "dose": "3 x 8 · TIP: same form, more reps"
+                  "dose": "3 x TF (aim 8) · TIP: same form, more reps"
                 },
                 {
                   "name": "Full push-ups, 2s pause at the bottom",
-                  "baseDose": "3 x 8",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "graduation: no sagging",
-                  "dose": "3 x 8 · TIP: graduation: no sagging"
+                  "dose": "3 x TF (aim 8) · TIP: graduation: no sagging"
                 }
               ]
             },
@@ -2655,32 +2655,32 @@
               "id": "birdDog",
               "baseName": "Bird dog → plank bird dog",
               "name": "Mat · Bird dog → plank bird dog",
-              "cue": "Hips level, reach long, slow. Push the floor away with the planted hand. Last set: to form failure (hips rock or tilt).",
+              "cue": "Hips level, reach long, slow. Push the floor away with the planted hand. Every set: to form failure (hips rock or tilt).",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Bird dog from tabletop",
-                  "baseDose": "2 x 8 each side",
+                  "baseDose": "2 x TF (aim 8) each side",
                   "tip": "opposite arm and leg",
-                  "dose": "2 x 8 each side · TIP: opposite arm and leg"
+                  "dose": "2 x TF (aim 8) each side · TIP: opposite arm and leg"
                 },
                 {
                   "name": "Bird dog, 3s hold",
-                  "baseDose": "2 x 6 each side",
+                  "baseDose": "2 x TF (aim 6) each side",
                   "tip": "no hip rocking",
-                  "dose": "2 x 6 each side · TIP: no hip rocking"
+                  "dose": "2 x TF (aim 6) each side · TIP: no hip rocking"
                 },
                 {
                   "name": "Bird dog, elbow to knee between reps",
-                  "baseDose": "2 x 8 each side",
+                  "baseDose": "2 x TF (aim 8) each side",
                   "tip": "slow crunch, long reach",
-                  "dose": "2 x 8 each side · TIP: slow crunch, long reach"
+                  "dose": "2 x TF (aim 8) each side · TIP: slow crunch, long reach"
                 },
                 {
                   "name": "Plank bird dog: lift opposite hand and foot",
-                  "baseDose": "3 x 5 each side",
+                  "baseDose": "3 x TF (aim 5) each side",
                   "tip": "graduation: wide feet, hips still",
-                  "dose": "3 x 5 each side · TIP: graduation: wide feet, hips still"
+                  "dose": "3 x TF (aim 5) each side · TIP: graduation: wide feet, hips still"
                 }
               ]
             },
@@ -2754,26 +2754,26 @@
               "id": "legPress",
               "baseName": "Leg press",
               "name": "Machines · Leg press",
-              "cue": "Back flat on the pad. Don't let your lower back round at the bottom. Last set: to form failure.",
+              "cue": "Back flat on the pad. Don't let your lower back round at the bottom. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Leg press, light",
-                  "baseDose": "2 x 12",
+                  "baseDose": "2 x TF (aim 12)",
                   "tip": "feet high on the plate = more glutes",
-                  "dose": "2 x 12 · NEEDS LEG PRESS · TIP: feet high on the plate = more glutes"
+                  "dose": "2 x TF (aim 12) · NEEDS LEG PRESS · TIP: feet high on the plate = more glutes"
                 },
                 {
                   "name": "Leg press, moderate",
-                  "baseDose": "2 x 12",
+                  "baseDose": "2 x TF (aim 12)",
                   "tip": "slow lowering",
-                  "dose": "2 x 12 · NEEDS LEG PRESS · TIP: slow lowering"
+                  "dose": "2 x TF (aim 12) · NEEDS LEG PRESS · TIP: slow lowering"
                 },
                 {
                   "name": "Single-leg leg press, light",
-                  "baseDose": "2 x 10 each",
+                  "baseDose": "2 x TF (aim 10) each",
                   "tip": "graduation: knee tracks over toes",
-                  "dose": "2 x 10 each · NEEDS LEG PRESS · TIP: graduation: knee tracks over toes"
+                  "dose": "2 x TF (aim 10) each · NEEDS LEG PRESS · TIP: graduation: knee tracks over toes"
                 }
               ]
             },
@@ -2853,32 +2853,32 @@
               "id": "legCurl",
               "baseName": "Leg curl machine",
               "name": "Machines · Leg curl machine",
-              "cue": "Hips stay pressed down. Slow lowering. 2 sets; move on after two sessions without lingering soreness. Last set: to form failure.",
+              "cue": "Hips stay pressed down. Slow lowering. 2 sets; move on after two sessions without lingering soreness. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Leg curl machine, light",
-                  "baseDose": "2 x 12",
+                  "baseDose": "2 x TF (aim 12)",
                   "tip": "set the pad just above the heels",
-                  "dose": "2 x 12 · NEEDS LEG CURL MACHINE · TIP: set the pad just above the heels"
+                  "dose": "2 x TF (aim 12) · NEEDS LEG CURL MACHINE · TIP: set the pad just above the heels"
                 },
                 {
                   "name": "Leg curl machine, moderate",
-                  "baseDose": "2 x 12",
+                  "baseDose": "2 x TF (aim 12)",
                   "tip": "squeeze at the top",
-                  "dose": "2 x 12 · NEEDS LEG CURL MACHINE · TIP: squeeze at the top"
+                  "dose": "2 x TF (aim 12) · NEEDS LEG CURL MACHINE · TIP: squeeze at the top"
                 },
                 {
                   "name": "Leg curl machine, 3s lowering",
-                  "baseDose": "2 x 10",
+                  "baseDose": "2 x TF (aim 10)",
                   "tip": "control the way down",
-                  "dose": "2 x 10 · NEEDS LEG CURL MACHINE · TIP: control the way down"
+                  "dose": "2 x TF (aim 10) · NEEDS LEG CURL MACHINE · TIP: control the way down"
                 },
                 {
                   "name": "Single-leg leg curl, light",
-                  "baseDose": "2 x 10 each",
+                  "baseDose": "2 x TF (aim 10) each",
                   "tip": "graduation: smooth both sides",
-                  "dose": "2 x 10 each · NEEDS LEG CURL MACHINE · TIP: graduation: smooth both sides"
+                  "dose": "2 x TF (aim 10) each · NEEDS LEG CURL MACHINE · TIP: graduation: smooth both sides"
                 }
               ]
             },
@@ -2886,32 +2886,32 @@
               "id": "rMobQuick",
               "baseName": "Right shoulder quick drill",
               "name": "Mat · Right shoulder quick drill",
-              "cue": "Back and ribs stay on the wall. Raise the arms only as high as they do. Last set: to form failure (back or ribs leave the wall).",
+              "cue": "Back and ribs stay on the wall. Raise the arms only as high as they do. Every set: to form failure (back or ribs leave the wall).",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Wall slides, ribs down",
-                  "baseDose": "2 x 10",
+                  "baseDose": "2 x TF (aim 10)",
                   "tip": "forearms slide up the wall",
-                  "dose": "2 x 10 · NEEDS WALL · TIP: forearms slide up the wall"
+                  "dose": "2 x TF (aim 10) · NEEDS WALL · TIP: forearms slide up the wall"
                 },
                 {
                   "name": "Wall slides, 3s hold at the top",
-                  "baseDose": "2 x 8",
+                  "baseDose": "2 x TF (aim 8)",
                   "tip": "no arch, breathe",
-                  "dose": "2 x 8 · NEEDS WALL · TIP: no arch, breathe"
+                  "dose": "2 x TF (aim 8) · NEEDS WALL · TIP: no arch, breathe"
                 },
                 {
                   "name": "Back to wall, active overhead hold, right arm",
-                  "baseDose": "3 x 10s",
+                  "baseDose": "3 x TF (aim 10s)",
                   "tip": "arm hovers, doesn't rest on the wall",
-                  "dose": "3 x 10s · NEEDS WALL · TIP: arm hovers, doesn't rest on the wall"
+                  "dose": "3 x TF (aim 10s) · NEEDS WALL · TIP: arm hovers, doesn't rest on the wall"
                 },
                 {
                   "name": "Active overhead holds, both arms",
-                  "baseDose": "3 x 15s",
+                  "baseDose": "3 x TF (aim 15s)",
                   "tip": "graduation: back flat the whole time",
-                  "dose": "3 x 15s · NEEDS WALL · TIP: graduation: back flat the whole time"
+                  "dose": "3 x TF (aim 15s) · NEEDS WALL · TIP: graduation: back flat the whole time"
                 }
               ]
             },
@@ -2985,32 +2985,32 @@
               "id": "floorPress",
               "baseName": "Optional: Close-grip dumbbell floor press",
               "name": "Mat · Optional: Close-grip dumbbell floor press",
-              "cue": "Elbows close to your sides. Upper arms touch the floor softly, then press. Last set: to form failure.",
+              "cue": "Elbows close to your sides. Upper arms touch the floor softly, then press. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Floor press, 20 lb dumbbells",
-                  "baseDose": "3 x 10",
+                  "baseDose": "3 x TF (aim 10)",
                   "tip": "lower slowly",
-                  "dose": "3 x 10 · NEEDS DUMBBELLS · TIP: lower slowly"
+                  "dose": "3 x TF (aim 10) · NEEDS DUMBBELLS · TIP: lower slowly"
                 },
                 {
                   "name": "Floor press, 25 lb dumbbells",
-                  "baseDose": "3 x 10",
+                  "baseDose": "3 x TF (aim 10)",
                   "tip": "wrists stacked over elbows",
-                  "dose": "3 x 10 · NEEDS DUMBBELLS · TIP: wrists stacked over elbows"
+                  "dose": "3 x TF (aim 10) · NEEDS DUMBBELLS · TIP: wrists stacked over elbows"
                 },
                 {
                   "name": "Floor press, 30 lb dumbbells",
-                  "baseDose": "3 x 8",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "press straight up",
-                  "dose": "3 x 8 · NEEDS DUMBBELLS · TIP: press straight up"
+                  "dose": "3 x TF (aim 8) · NEEDS DUMBBELLS · TIP: press straight up"
                 },
                 {
                   "name": "Floor press, 30 lb, 2s pause on the floor",
-                  "baseDose": "3 x 8",
+                  "baseDose": "3 x TF (aim 8)",
                   "tip": "graduation: no bounce",
-                  "dose": "3 x 8 · NEEDS DUMBBELLS · TIP: graduation: no bounce"
+                  "dose": "3 x TF (aim 8) · NEEDS DUMBBELLS · TIP: graduation: no bounce"
                 }
               ]
             },
@@ -3018,26 +3018,26 @@
               "id": "calf",
               "baseName": "Optional: Calf raises on the leg press",
               "name": "Machines · Optional: Calf raises on the leg press",
-              "cue": "Balls of your feet on the bottom edge of the plate, knees soft. Slow stretch at the bottom. Last set: to form failure.",
+              "cue": "Balls of your feet on the bottom edge of the plate, knees soft. Slow stretch at the bottom. Every set: to form failure.",
               "startStep": 0,
               "steps": [
                 {
                   "name": "Calf raises on the leg press, light",
-                  "baseDose": "2 x 15",
+                  "baseDose": "2 x TF (aim 15)",
                   "tip": "full range, slow",
-                  "dose": "2 x 15 · NEEDS LEG PRESS · TIP: full range, slow"
+                  "dose": "2 x TF (aim 15) · NEEDS LEG PRESS · TIP: full range, slow"
                 },
                 {
                   "name": "Calf raises on the leg press, moderate",
-                  "baseDose": "2 x 15",
+                  "baseDose": "2 x TF (aim 15)",
                   "tip": "pause at the top",
-                  "dose": "2 x 15 · NEEDS LEG PRESS · TIP: pause at the top"
+                  "dose": "2 x TF (aim 15) · NEEDS LEG PRESS · TIP: pause at the top"
                 },
                 {
                   "name": "Single-leg calf raises on the leg press",
-                  "baseDose": "2 x 10 each",
+                  "baseDose": "2 x TF (aim 10) each",
                   "tip": "graduation: smooth both sides",
-                  "dose": "2 x 10 each · NEEDS LEG PRESS · TIP: graduation: smooth both sides"
+                  "dose": "2 x TF (aim 10) each · NEEDS LEG PRESS · TIP: graduation: smooth both sides"
                 }
               ]
             },
