@@ -1192,7 +1192,7 @@
               "after": ""
             },
             {
-              "name": "1B: Push · Mat · BRING — MAT, WALL, BALL, DUMBBELLS, BARBELL, BENCH, LOW BAR",
+              "name": "1B: Push · Mat → Machines · BRING — MAT, WALL, BALL, DUMBBELLS, BARBELL, BENCH, LOW BAR, CABLE",
               "gear": [
                 "MAT",
                 "WALL",
@@ -1200,7 +1200,8 @@
                 "DUMBBELLS",
                 "BARBELL",
                 "BENCH",
-                "LOW BAR"
+                "LOW BAR",
+                "CABLE"
               ],
               "sections": [
                 {
@@ -1212,6 +1213,12 @@
                     "ballRollout",
                     "floorPress"
                   ]
+                },
+                {
+                  "name": "Machines",
+                  "ladders": [
+                    "frontRaise"
+                  ]
                 }
               ],
               "ladders": [
@@ -1219,7 +1226,8 @@
                 "bear",
                 "ohp",
                 "ballRollout",
-                "floorPress"
+                "floorPress",
+                "frontRaise"
               ],
               "after": ""
             },
@@ -3096,6 +3104,39 @@
                   "baseDose": "3 x 5s",
                   "tip": "graduation: look slightly forward",
                   "dose": "3 x 5s · TIP: graduation: look slightly forward"
+                }
+              ]
+            },
+            {
+              "id": "frontRaise",
+              "baseName": "Optional: Cable front raise",
+              "name": "Machines · Optional: Cable front raise",
+              "cue": "One arm at a time, arm straight, ribs down. Raise only as high as your back stays flat. Stop 1–2 reps short.",
+              "startStep": 0,
+              "steps": [
+                {
+                  "name": "Cable front raise, light, to eye level",
+                  "baseDose": "3 x 12 each arm",
+                  "tip": "thumb up, slow 3s lowering",
+                  "dose": "3 x 12 each arm · NEEDS CABLE · TIP: thumb up, slow 3s lowering"
+                },
+                {
+                  "name": "Cable front raise, light, a little above eye level",
+                  "baseDose": "3 x 10 each arm",
+                  "tip": "stop where your back starts to arch",
+                  "dose": "3 x 10 each arm · NEEDS CABLE · TIP: stop where your back starts to arch"
+                },
+                {
+                  "name": "Cable front raise, moderate",
+                  "baseDose": "3 x 10 each arm",
+                  "tip": "no swinging, stand tall",
+                  "dose": "3 x 10 each arm · NEEDS CABLE · TIP: no swinging, stand tall"
+                },
+                {
+                  "name": "Cable front raise, moderate, 3s lowering",
+                  "baseDose": "3 x 10 each arm",
+                  "tip": "graduation: smooth, no shrugging",
+                  "dose": "3 x 10 each arm · NEEDS CABLE · TIP: graduation: smooth, no shrugging"
                 }
               ]
             }
